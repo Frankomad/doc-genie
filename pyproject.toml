@@ -1,0 +1,19 @@
+[project]
+name = "doc-genie"
+version = "0.1.0"
+description = "Personal document Q&A assistant — multi-agent on the OpenAI Agents SDK with Gmail MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai-agents>=0.4.1",
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "python-multipart>=0.0.9",
+    "pydantic>=2.6",
+    "python-dotenv>=1.0",
+    "requests>=2.31",
+]
+
+[tool.setuptools]
+packages = ["agent", "tools"]
+py-modules = ["main", "models", "setup_database"]
